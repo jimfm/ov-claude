@@ -45,14 +45,14 @@ This plugin requires an OpenViking configuration file. Choose one:
 **Option 1: Project-local config (recommended)**
 ```bash
 # Create ov.conf in your project root
-cp ~/your-ov-config/ov.conf ./ov.conf
+cp $HOME/path-to-openviking/ov.conf ./ov.conf
 ```
 
 **Option 2: Global config (used for all projects)**
 ```bash
 # Set up global config (checked if project ov.conf missing)
 mkdir -p ~/.openviking
-cp ~/your-ov-config/ov.conf ~/.openviking/ov.conf
+cp $HOME/path-to-openviking/ov.conf ~/.openviking/ov.conf
 ```
 
 The plugin will look for configuration in this order:
@@ -92,19 +92,26 @@ Then returns concise, source-linked memory summaries.
 
 ## One-click E2E
 
-Run a real Claude headless session end-to-end using source config:
+Run a real Claude headless session end-to-end. The script auto-detects paths relative to its location:
 
 ```bash
-cd /Users/jmunro/code/agentic-ai/OpenViking
-bash /Users/jmunro/code/agentic-ai/plugins/ov-claude/scripts/run_e2e_claude_session.sh
+bash ./scripts/run_e2e_claude_session.sh
 ```
 
-Custom source config and prompt:
+Or provide custom source config and prompt (useful if your OpenViking setup is elsewhere):
 
 ```bash
-bash /Users/jmunro/code/agentic-ai/plugins/ov-claude/scripts/run_e2e_claude_session.sh \
-  /Users/jmunro/code/agentic-ai/OpenViking/ov.conf \
+bash ./scripts/run_e2e_claude_session.sh \
+  $HOME/path-to-openviking/ov.conf \
   "Custom prompt here"
+```
+
+**Example with absolute paths:**
+
+```bash
+bash /path/to/ov-claude/scripts/run_e2e_claude_session.sh \
+  $HOME/projects/OpenViking/ov.conf \
+  "Test prompt"
 ```
 
 What the script does:

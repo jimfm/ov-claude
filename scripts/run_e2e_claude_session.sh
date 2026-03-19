@@ -7,17 +7,16 @@
 # 3) SessionEnd committed the OpenViking session
 # 4) Session archive file was created
 #
-# Default source config:
-#   /Users/jmunro/code/agentic-ai/OpenViking/ov.conf
+# Default source config location (computed relative to this script)
 
 set -euo pipefail
-
-SOURCE_OV_CONF_DEFAULT="/Users/jmunro/code/agentic-ai/OpenViking/ov.conf"
-PROMPT_DEFAULT="请只回复: E2E_HTTP_OK"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PLUGIN_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 PROJECT_ROOT="$(cd "$PLUGIN_DIR/../.." && pwd)"
+
+SOURCE_OV_CONF_DEFAULT="$PROJECT_ROOT/OpenViking/ov.conf"
+PROMPT_DEFAULT="请只回复: E2E_HTTP_OK"
 
 SOURCE_OV_CONF="${1:-$SOURCE_OV_CONF_DEFAULT}"
 PROMPT="${2:-$PROMPT_DEFAULT}"
