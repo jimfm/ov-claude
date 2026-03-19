@@ -1,0 +1,20 @@
+{
+  "name": "jimfm/ov-claude",
+  "description": "OpenViking memory plugin for Claude Code",
+  "owner": {
+    "name": "Jim Munro",
+    "email": "jim@munro.dev"
+  },
+  "plugins": [
+    {
+      "name": "openviking-memory",
+      "description": "Semantic search for Claude Code conversations. Remember past discussions, decisions, and patterns.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Jim Munro",
+        "email": "jim@munro.dev"
+      }
+    }
+  ]
+}
