@@ -3,7 +3,7 @@
   "description": "OpenViking memory plugin for Claude Code",
   "owner": {
     "name": "Jim Munro",
-    "email": "jim@munro.dev"
+    "email": "jim@jimfm.dev"
   },
   "plugins": [
     {
@@ -13,7 +13,7 @@
       "source": "./",
       "author": {
         "name": "Jim Munro",
-        "email": "jim@munro.dev"
+        "email": "jim@jimfm.dev"
       }
     }
   ]
